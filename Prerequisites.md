@@ -1,6 +1,6 @@
 # Prerequisites
 
-_Mandatory required tools and software's to use the framework: _
+_Mandatory required tools and software's to use the framework:_
 
 * **NodeJS and NPM**
 * **Wrangler CLI** - [[Download]](https://developers.cloudflare.com/workers/wrangler/install-and-update/)
