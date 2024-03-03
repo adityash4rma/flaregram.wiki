@@ -15,6 +15,14 @@ Use any file explorer or cmd/bash/powershell to rename, here am using powershell
 Rename-Item .\wrangler_sample.toml .\wrangler.toml
 ```  
 
+### Adding Environment Variables:
+1. `BOT_TOKEN`
+> It is the Bot Token of your Telegram Bot, can be obtained from @botfather (on telegram), [How to Get BOT_TOKEN](https://medium.com/geekculture/generate-telegram-token-for-bot-api-d26faf9bf064)
+
+2. `WEBHOOK_URL`
+> The 
+
+
 ## Installations:
 
 1. Install all the packages in `package.json` in the flaregram directory by:
