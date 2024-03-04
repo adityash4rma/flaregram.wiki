@@ -20,8 +20,13 @@ Rename-Item .\wrangler_sample.toml .\wrangler.toml
 > It is the Bot Token of your Telegram Bot, can be obtained from @botfather (on telegram), [How to Get BOT_TOKEN](https://medium.com/geekculture/generate-telegram-token-for-bot-api-d26faf9bf064)
 
 2. `WEBHOOK_URL`
-> The 
+> The webhook url with the format `cloudflare workers domain`/bot, i.e. `https://myworker.aditya.workers.dev/bot`, the endpoint should be `/bot` and nothing else.
 
+3. `SECRET_TOKEN` (optional)
+>The token is useful to ensure that the request sent from our bot is sent by us. Token should be 1-256 characters. Only characters A-Z, a-z, 0-9, _ and - are allowed. 
+
+4. `DROP_PENDING_UPDATES` (optional)
+> Set `True` to drop all pending updates.
 
 ## Installations:
 
